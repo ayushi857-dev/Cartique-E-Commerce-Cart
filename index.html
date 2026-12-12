@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-commerce Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <section>
+      <h1>Shop</h1>
+      <p class="sub">Add items to your cart. Prices in USD.</p>
+      <div class="cats" id="cats"></div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <aside class="cart">
+      <h2>Your cart <span class="badge" id="count">0</span></h2>
+      <ul class="items" id="items"></ul>
+      <div class="empty" id="empty">Your cart is empty</div>
+      <div class="totals">
+        <div class="row"><span>Subtotal</span><span id="sub">$0.00</span></div>
+        <div class="row"><span>Discount</span><span id="disc">-$0.00</span></div>
+        <div class="row"><span>Tax (8%)</span><span id="tax">$0.00</span></div>
+        <div class="row total"><span>Total</span><span id="total">$0.00</span></div>
+      </div>
+      <div class="promo"><input id="code" placeholder="Promo code (try SAVE10)" /><button id="apply">Apply</button></div>
+      <button class="checkout" id="checkout" disabled>Checkout</button>
+      <div class="msg" id="msg"></div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
